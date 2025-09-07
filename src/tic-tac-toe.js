@@ -10,4 +10,4 @@ function generateBoard(rows, cols, initialValue) {
 
 export {
   generateBoard
-}
+};
