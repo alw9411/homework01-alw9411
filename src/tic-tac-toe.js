@@ -116,6 +116,9 @@ function isBoardFull(board){
 }
 
 function isValidMove(board, algebraicNotation){
+  if (!algebraicToRowCol(algebraicNotation)){
+    return false;
+  }
   const boardSize = Math.sqrt(board.length);
   const row = algebraicToRowCol(algebraicNotation).row;
   const col = algebraicToRowCol(algebraicNotation).col;
